@@ -4,9 +4,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 export interface Workout {
     id: string;
     title: string;
-    type: 'run' | 'bike' | 'swim';
-    distance: number;
-    duration: number;
+    type: 'run' | 'bike' | 'swim' | 'volleyball'; // Volleyball hinzugefügt
+    distance?: number; // Optional, da Volleyball/Schwimmen oft in Hallen/Zeit gemessen wird
+    duration: number; // Minuten
     createdAt: string;
 }
 
